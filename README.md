@@ -34,8 +34,6 @@ Background  : Networking, cloud infrastructure, automation
 
 Goal        : Cloud / DevOps / Cisco DevNet Engineering
 
-Approach    : Understand the system → build it → troubleshoot it
-              → automate it
 ```
 
 ---
