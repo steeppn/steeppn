@@ -168,6 +168,28 @@ flowchart LR
 </tr>
 </table>
 
+<br>
+
+<table width="100%">
+<tr>
+
+<td align="center" width="30%">
+  <a href="https://engage.aspireleaders.org/share/certificate/did:rcw:e9b502db-4362-4ec9-a77a-97f73020bd20">
+    <img src="./assets/certs/aspire-institute.png" height="64" alt="Aspire Institute"/>
+  </a>
+</td>
+
+<td align="left" width="70%">
+  <strong>Aspire Leaders Program — Graduate &amp; Alumni</strong><br>
+  <sub>Aspire Institute · Global leadership program for first-generation and limited-income students</sub><br><br>
+  <a href="https://engage.aspireleaders.org/share/certificate/did:rcw:e9b502db-4362-4ec9-a77a-97f73020bd20">
+    <img src="https://img.shields.io/badge/VERIFY_LETTER_OF_ACKNOWLEDGEMENT-6B8E23?style=for-the-badge&logoColor=white"/>
+  </a>
+</td>
+
+</tr>
+</table>
+
 </div>
 
 ---
