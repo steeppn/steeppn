@@ -180,7 +180,7 @@ flowchart LR
 </td>
 <td align="left" width="78%" valign="middle">
   <strong>Aspire Leaders Program — Graduate &amp; Alumni</strong><br>
-  <sub>Aspire Institute · Global leadership program founded by <strong>Harvard Business School</strong> professors Tarun Khanna &amp; Karim Lakhani, built on the Harvard case-method curriculum to develop the next generation of leaders from around the world</sub><br>
+  <sub>Aspire Institute · Formerly part of Harvard University, founded by Harvard Business School professors</sub><br>
   <sub><a href="https://engage.aspireleaders.org/share/certificate/did:rcw:e9b502db-4362-4ec9-a77a-97f73020bd20">Verify letter of acknowledgement ↗</a></sub>
 </td>
 </tr>
