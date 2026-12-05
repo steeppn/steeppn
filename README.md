@@ -175,8 +175,8 @@ flowchart LR
 
 <table width="100%">
 <tr>
-<td align="center" width="35%" valign="middle">
-  <img src="./assets/certs/aspire-institute.png" height="135" alt="Aspire Institute"/>
+<td align="center" width="380" valign="middle">
+  <img src="./assets/certs/aspire-institute.png" width="340" alt="Aspire Institute"/>
 </td>
 <td align="left" width="65%" valign="middle">
   <strong>Aspire Leaders Program — Graduate &amp; Alumni</strong><br>
