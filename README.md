@@ -175,10 +175,10 @@ flowchart LR
 
 <table width="100%">
 <tr>
-<td align="center" width="22%" valign="middle">
-  <img src="./assets/certs/aspire-institute.png" height="56" alt="Aspire Institute"/>
+<td align="center" width="35%" valign="middle">
+  <img src="./assets/certs/aspire-institute.png" height="100" alt="Aspire Institute"/>
 </td>
-<td align="left" width="78%" valign="middle">
+<td align="left" width="65%" valign="middle">
   <strong>Aspire Leaders Program — Graduate &amp; Alumni</strong><br>
   <sub>Aspire Institute · Formerly part of Harvard University, founded by Harvard Business School professors</sub><br>
   <sub><a href="https://engage.aspireleaders.org/share/certificate/did:rcw:e9b502db-4362-4ec9-a77a-97f73020bd20">Verify letter of acknowledgement ↗</a></sub>
